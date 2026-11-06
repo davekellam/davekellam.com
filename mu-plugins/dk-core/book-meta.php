@@ -139,7 +139,7 @@ function get_book_meta_fields(): array {
 	return [
 		[
 			'key'   => 'book_review_url',
-			'label' => 'Review URL',
+			'label' => 'Book URL',
 		],
 		[
 			'key'   => 'book_author',
