@@ -10,7 +10,7 @@
     "build:prod": "NODE_ENV=production postcss src/css/style.css -o dist/css/style.css"
   },
   "devDependencies": {
-    "cssnano": "8.0.5",
+    "cssnano": "10.1.1",
     "postcss": "^8.5.26",
     "postcss-cli": "^11.0.1",
     "postcss-import": "^16.2.0"
